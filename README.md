@@ -12,33 +12,11 @@
 
 ## About me
 
-- Studying Software Engineering at the Faculty of Computer and Information Sciences, Ain Shams University (2025 – 2029), and the University of East London
-- Trained in Flutter with RoboTech FCIS, and in Python with Samsung Innovation Campus
-- Working lately with PostgreSQL, Hibernate, and statistical analysis in Python
-- Based in Cairo, Egypt. I speak Arabic and English
-- **Open to internships and collaborative projects**
+I'm a Software Engineering student at Ain Shams University and the University of East London (2025 – 2029). My focus is building software that makes everyday tasks simpler for the people who use it, and most of my projects have been team efforts.
 
-## Tech stack
+I trained with Samsung Innovation Campus and RoboTech ASU. Before university, I worked in business development and volunteered in public relations and content writing, so I care as much about clear communication as I do about the work itself.
 
-**Languages**<br/>
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square)
-
-**Frameworks and libraries**<br/>
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![Qt](https://img.shields.io/badge/Qt-41CD52?style=flat-square&logo=qt&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-
-**Data and tools**<br/>
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+I'm based in Cairo, I speak Arabic and English, and I'm **open to internships and collaborative projects**.
 
 ## Featured projects
 
