@@ -47,6 +47,7 @@
 | **[Floosy](https://github.com/CybrAdm/Floosy)** | Personal finance app with budgets, charts, cloud sync, and full Arabic support | Flutter, Firebase |
 | **[College Management System](https://github.com/CybrAdm/College-Management-System-GUI)** | Desktop app with student, staff, and admin dashboards | C++, Qt |
 | **[Coursera DB](https://github.com/CybrAdm/Coursera-DB)** | A 20-table learning platform database, from ER diagram to JPA entities | PostgreSQL, Java, Hibernate |
+| **[Life Expectancy Analysis](https://github.com/CybrAdm/Life-Expectancy-Analysis)** | Statistical study of WHO data across 133 countries, with tests and regression | Python, pandas, scikit-learn |
 | **[CyberAware](https://github.com/CybrAdm/CyberAware)** | Cyber incident reporting app with hand-written data structures | Python, Streamlit |
 | **[SIC Freelance Project Hub](https://github.com/CybrAdm/SIC-Freelance-Project-Hub)** | Freelance marketplace with milestones, invoicing, and commission | Python |
 
