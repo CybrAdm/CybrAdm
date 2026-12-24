@@ -1,8 +1,9 @@
 <h1 align="center">Adam Ahmed Abdelbaset</h1>
 
 <p align="center">
-  <b>Software Engineering student at Ain Shams University</b><br/>
-  I build mobile apps, desktop software, and data projects.
+  <b>Software Engineering Student</b><br/>
+  Ain Shams University · University of East London<br/>
+  Cairo, Egypt
 </p>
 
 <p align="center">
@@ -10,23 +11,34 @@
   <a href="mailto:adam.egy6@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
-## About me
+## Profile
 
-I'm a Software Engineering student at Ain Shams University and the University of East London (2025 – 2029). My focus is building software that makes everyday tasks simpler for the people who use it, and most of my projects have been team efforts.
+Software Engineering student and Samsung Innovation Campus graduate with project experience across mobile, desktop, and data. I have delivered most of my work in teams of four to eight, taking projects from initial design to documented, working software. I also bring experience in business development and public relations, which shaped how I communicate and coordinate within a team.
 
-I trained with Samsung Innovation Campus and RoboTech ASU. Before university, I worked in business development and volunteered in public relations and content writing, so I care as much about clear communication as I do about the work itself.
+**Currently seeking a software engineering internship.**
 
-I'm based in Cairo, I speak Arabic and English, and I'm **open to internships and collaborative projects**.
+## Selected projects
 
-## Featured projects
-
-| Project | What it is | Built with |
+| Project | Summary | Context |
 |---|---|---|
-| **[Floosy](https://github.com/CybrAdm/Floosy)** | Personal finance app with budgets, charts, cloud sync, and full Arabic support | Flutter, Firebase |
-| **[College Management System](https://github.com/CybrAdm/College-Management-System-GUI)** | Desktop app with student, staff, and admin dashboards | C++, Qt |
-| **[Coursera DB](https://github.com/CybrAdm/Coursera-DB)** | A 20-table learning platform database, from ER diagram to JPA entities | PostgreSQL, Java, Hibernate |
-| **[Life Expectancy Analysis](https://github.com/CybrAdm/Life-Expectancy-Analysis)** | Statistical study of WHO data across 133 countries, with tests and regression | Python, pandas, scikit-learn |
-| **[CyberAware](https://github.com/CybrAdm/CyberAware)** | Cyber incident reporting app with hand-written data structures | Python, Streamlit |
-| **[SIC Freelance Project Hub](https://github.com/CybrAdm/SIC-Freelance-Project-Hub)** | Freelance marketplace with milestones, invoicing, and commission | Python |
+| **[CyberAware](https://github.com/CybrAdm/CyberAware)** | Platform for reporting cyber incidents, prioritizing their review, and raising security awareness | Samsung Innovation Campus graduation project, team of 6 |
+| **[Coursera DB](https://github.com/CybrAdm/Coursera-DB)** | 20-table database for an online learning platform, taken from ER diagram to working code | Database course, team of 8 |
+| **[Life Expectancy Analysis](https://github.com/CybrAdm/Life-Expectancy-Analysis)** | Statistical study of WHO data covering 133 countries over 16 years | Statistical Analysis course, team of 4 |
+| **[Floosy](https://github.com/CybrAdm/Floosy)** | Personal finance app with budgets, spending reports, and full Arabic and English support | RoboTech ASU summer training, team project |
+| **[College Management System](https://github.com/CybrAdm/College-Management-System-GUI)** | Desktop application with separate student, staff, and administration dashboards, released for Windows | Ain Shams University, team project |
+| **[SIC Freelance Project Hub](https://github.com/CybrAdm/SIC-Freelance-Project-Hub)** | Freelance marketplace covering project matching, milestones, invoicing, and payments | Samsung Innovation Campus capstone, team project |
 
-**Also:** [SIC Smart Bank](https://github.com/CybrAdm/SIC-Smart-Bank-System) · [Nirvana Coffee Shop](https://github.com/CybrAdm/Coffee-Shop-Flutter) · [Football Quiz](https://github.com/CybrAdm/Simple-Quiz-Flutter) · [CMS (console)](https://github.com/CybrAdm/College-Management-System)
+## Experience
+
+| Role | Organization | Period |
+|---|---|---|
+| Coding & Programming Trainee | Samsung Innovation Campus | Jul 2026 – Oct 2026 |
+| Mobile Development Trainee | RoboTech ASU | Jul 2026 – Aug 2026 |
+| Business Development Specialist | LocHere | Jul 2023 – Oct 2023 |
+
+## Education and certifications
+
+- **BSc in Software Engineering**, Faculty of Computer and Information Sciences, Ain Shams University, 2025 – 2029
+- **Software Engineering**, University of East London, 2025 – 2029
+- **Mobile Development Summer Training**, RoboTech ASU, 2026
+- **IELTS Academic**, overall band 6.5 (CEFR B2), 2026
